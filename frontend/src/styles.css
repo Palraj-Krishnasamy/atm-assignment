@@ -1,0 +1,49 @@
+*{box-sizing:border-box}body{margin:0;font-family:Inter,system-ui,-apple-system,BlinkMacSystemFont,"Segoe UI",sans-serif;background:#f4f6f8;color:#17212b}.app{max-width:1080px;margin:auto;padding:38px 24px 70px}header{display:flex;justify-content:space-between;align-items:center;margin-bottom:28px}h1{margin:2px 0;font-size:42px}h2{margin:6px 0;font-size:28px}h3{margin-top:0}p{color:#68737d;line-height:1.5}.eyebrow{font-size:11px;font-weight:800;letter-spacing:1.4px;color:#63707b}.card{background:#fff;border:1px solid #e2e6ea;border-radius:18px;padding:26px;box-shadow:0 8px 30px rgba(20,35,50,.05)}.auth-card{max-width:540px;margin:40px auto}.auth-icon{font-size:32px}.auth-card label{display:block;font-size:13px;font-weight:700;margin-top:15px}.auth-card input{margin-top:7px}.row{display:flex;gap:10px}input{width:100%;padding:13px 14px;border:1px solid #d5dce2;border-radius:10px;outline:0;margin:6px 0;font-size:15px}input:focus{border-color:#17212b;box-shadow:0 0 0 3px rgba(23,33,43,.08)}button{border:0;border-radius:10px;padding:13px 18px;background:#17212b;color:white;font-weight:700;cursor:pointer;margin-top:8px}button:disabled{opacity:.4;cursor:not-allowed}.primary{background:#17212b}.secondary{background:white;color:#17212b;border:1px solid #d5dce2}.full{width:100%;margin-top:18px}.security-note{font-size:12px;text-align:center;margin-bottom:0}.tabs{display:flex;gap:8px;max-width:540px;margin:0 auto 10px}.tab{flex:1;background:white;color:#68737d;border:1px solid #dfe4e8}.tab.active{background:#17212b;color:white}.pin-row{display:flex;gap:8px;align-items:center}.success-box{margin-top:20px;padding:18px;border-radius:12px;background:#eefaf2;border:1px solid #c9ebd4;color:#185c2c}.success-box div{margin-top:7px}.success-box small{display:block;margin-top:8px}.hero{display:flex;justify-content:space-between;align-items:center;margin-bottom:22px;background:#17212b;color:white}.hero p,.hero .eyebrow{color:#b9c4cd}.balance{text-align:right}.balance span{display:block;color:#b9c4cd;font-size:13px}.balance strong{font-size:38px}.header-account{display:flex;align-items:center;gap:16px;font-size:13px;color:#68737d}.header-account button{margin-top:0}.grid{display:grid;grid-template-columns:repeat(2,1fr);gap:18px}.action-card button{width:100%;margin-top:12px}.debt,.transaction{display:flex;justify-content:space-between;padding:13px 0;border-bottom:1px solid #edf0f2}.transactions{margin-top:18px}.muted{color:#89939c}.message{margin-top:20px;padding:14px 18px;background:#fff7e6;color:#805b12;border:1px solid #f0dca8;border-radius:10px}.field-error{font-size:13px;color:#a52a2a;margin-top:4px}.section-heading{display:flex;justify-content:space-between;align-items:flex-start}.section-heading p{margin-top:-4px}.history-count{font-size:12px;background:#eef2f5;padding:7px 10px;border-radius:999px;color:#68737d}.transaction-list{margin-top:8px}.transaction{align-items:center;gap:16px}.transaction-detail,.transaction small{display:block;color:#68737d;margin-top:4px}.transaction small{font-size:11px}.transaction-amount{text-align:right}.transaction-amount span{display:block;color:#68737d;font-size:11px;margin-top:4px}@media(max-width:720px){.grid{grid-template-columns:1fr}.hero{flex-direction:column;align-items:flex-start}.balance{text-align:left;margin-top:18px}.row,.pin-row{flex-direction:column}.header-account{align-items:flex-end;flex-direction:column;gap:6px}.app{padding:24px 15px 50px}}
+
+
+.history-actions {
+  display: flex;
+  align-items: center;
+  gap: 12px;
+}
+
+.transaction-table-wrap {
+  overflow-x: auto;
+  border: 1px solid #e6e9ef;
+  border-radius: 12px;
+}
+
+.transaction-table {
+  width: 100%;
+  min-width: 900px;
+  border-collapse: collapse;
+  font-size: 14px;
+}
+
+.transaction-table th,
+.transaction-table td {
+  padding: 12px 14px;
+  text-align: left;
+  border-bottom: 1px solid #eef0f4;
+  white-space: nowrap;
+}
+
+.transaction-table th {
+  background: #f7f8fa;
+  font-weight: 700;
+  color: #4b5563;
+}
+
+.transaction-table tbody tr:last-child td {
+  border-bottom: 0;
+}
+
+.transaction-table tbody tr:hover {
+  background: #fafbfc;
+}
+
+@media (max-width: 700px) {
+  .history-actions {
+    flex-wrap: wrap;
+  }
+}

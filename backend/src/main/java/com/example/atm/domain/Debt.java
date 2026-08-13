@@ -1,0 +1,4 @@
+package com.example.atm.domain;
+import jakarta.persistence.*; import java.math.BigDecimal;
+@Entity @Table(name="debts",uniqueConstraints=@UniqueConstraint(name="uk_debt_pair",columnNames={"debtor_id","creditor_id"}))
+public class Debt { @Id @GeneratedValue(strategy=GenerationType.IDENTITY) Long id; @ManyToOne(optional=false,fetch=FetchType.LAZY) @JoinColumn(name="debtor_id") Customer debtor; @ManyToOne(optional=false,fetch=FetchType.LAZY) @JoinColumn(name="creditor_id") Customer creditor; @Column(nullable=false,precision=19,scale=2) BigDecimal amount; protected Debt(){} public Debt(Customer d,Customer c,BigDecimal a){debtor=d;creditor=c;amount=a;} public Customer getDebtor(){return debtor;} public Customer getCreditor(){return creditor;} public BigDecimal getAmount(){return amount;} public void add(BigDecimal a){amount=amount.add(a);} public void reduce(BigDecimal a){amount=amount.subtract(a);} }
